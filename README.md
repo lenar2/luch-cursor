@@ -56,13 +56,13 @@ git clone https://github.com/lenar2/luch-cursor.git ~/.cursor/plugins/local/luch
 3. Complete the supported OAuth flow with your own enabled LUCH account.
 4. Start with an inspection-only request: *“Check the status of the test server I selected. Do not run changes.”*
 
-[Plugin manifest](.cursor-plugin/plugin.json) · [MCP configuration](mcp.json) · [Technical setup](https://luch.lenarsalimov.ru/docs/get-started/)
+[Plugin manifest](.cursor-plugin/plugin.json) · [MCP configuration](mcp.json) · [Technical setup](https://luchone.com/docs/get-started/)
 
 ## Your code. Your environment. Your release decision.
 
 LUCH can help Cursor move from a code suggestion to work grounded in the selected environment. You choose the repository, server and permission scope. A proposed patch is not a deployment.
 
-The public plugin source is available to inspect. Service access and device pairing depend on your account and host. See [service status](https://luch.lenarsalimov.ru/en/status/) or [support](https://luch.lenarsalimov.ru/support/).
+The public plugin source is available to inspect. Service access and device pairing depend on your account and host. See [service status](https://luchone.com/en/status/) or [support](https://luchone.com/support/).
 
 <details><summary>For developers and reviewers</summary>
 
